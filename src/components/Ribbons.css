@@ -1,0 +1,10 @@
+.ribbons-container {
+    /* This ensures the div fills the entire wrapper area, 
+       which the internal WebGL canvas will then fill. */
+    width: 100%;
+    height: 100%;
+    position: absolute; /* Allows the container to sit on top of the content */
+    top: 0;
+    left: 0;
+    pointer-events: none; /* CRITICAL: Allows clicks to pass through to the rest of your portfolio */
+}
